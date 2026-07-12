@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Een relationele database beheren met het Spring-ecosysteem">
+        <meta name="description" content="Управління реляційною базою даних за допомогою екосистеми Spring">
       
       
         <meta name="author" content="Serge Tahé">
@@ -29,7 +29,7 @@
     
     
       
-        <title>3. Вступ до API JDBC - Een relationele database beheren met het Spring-ecosysteem</title>
+        <title>3. Вступ до API JDBC - Управління реляційною базою даних за допомогою екосистеми Spring</title>
       
     
     
@@ -67,7 +67,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    var siteName = "Een relationele database beheren met het Spring-ecosysteem";
+    var siteName = "Управління реляційною базою даних за допомогою екосистеми Spring";
     gtag('config', 'G-EBZC3JVJNR', {
         'page_title': siteName
     });
@@ -110,7 +110,7 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="index.html" title="Een relationele database beheren met het Spring-ecosysteem" class="md-header__button md-logo" aria-label="Een relationele database beheren met het Spring-ecosysteem" data-md-component="logo">
+    <a href="index.html" title="Управління реляційною базою даних за допомогою екосистеми Spring" class="md-header__button md-logo" aria-label="Управління реляційною базою даних за допомогою екосистеми Spring" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -124,7 +124,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Een relationele database beheren met het Spring-ecosysteem
+            Управління реляційною базою даних за допомогою екосистеми Spring
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -143,9 +143,9 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в темний режим"  type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+      <label class="md-header__button md-icon" title="Перейти в темний режим" for="__palette_1" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -153,9 +153,9 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Перейти в світлий режим"  type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+      <label class="md-header__button md-icon" title="Перейти в світлий режим" for="__palette_0" hidden>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
       </label>
     
@@ -248,13 +248,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="index.html" title="Een relationele database beheren met het Spring-ecosysteem" class="md-nav__button md-logo" aria-label="Een relationele database beheren met het Spring-ecosysteem" data-md-component="logo">
+    <a href="index.html" title="Управління реляційною базою даних за допомогою екосистеми Spring" class="md-nav__button md-logo" aria-label="Управління реляційною базою даних за допомогою екосистеми Spring" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    Een relationele database beheren met het Spring-ecosysteem
+    Управління реляційною базою даних за допомогою екосистеми Spring
   </label>
   
     <div class="md-nav__source">
@@ -285,7 +285,7 @@
   <span class="md-ellipsis">
     
   
-    Welkom
+    Ласкаво просимо
   
 
     
@@ -4804,9 +4804,9 @@
           https://stahe.github.io
         </a>
         <br>
-        Deze cursus-tutorial, geschreven door <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld onder de voorwaarden van de
-        <em>Creative Commons Naamsvermelding – Geen commercieel gebruik –
-        Gelijk delen 3.0 ongewijzigd</em>.
+        Цей навчальний курс, написаний <strong>Сержем Тахе</strong>, надається громадськості на умовах
+        <em>Creative Commons «Вказання авторства — Не для комерційного використання —
+        Поділитися на рівних умовах 3.0 без змін</em>.
 
       </div>
 

@@ -92,8 +92,8 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 // --- Copy-to-clipboard for code blocks (ODT converter) ---
 (function() {
-  var COPY_LABEL = "Kopiëren";
-  var COPIED_LABEL = "Gekopieerd";
+  var COPY_LABEL = "Копіювати";
+  var COPIED_LABEL = "Скопійовано";
   var ONLY_RECOGNIZED = true;
   var MIN_LINES = 4;
   var PYGMENTS_HEURISTIC = true;
